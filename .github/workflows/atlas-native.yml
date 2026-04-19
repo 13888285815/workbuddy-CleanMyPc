@@ -16,7 +16,7 @@ jobs:
   build-native:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Build and package Atlas native app
         run: ./scripts/atlas/package-native.sh
