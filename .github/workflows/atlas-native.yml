@@ -25,7 +25,7 @@ jobs:
         run: ./scripts/atlas/verify-dmg-install.sh
 
       - name: Upload native app and installer artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: atlas-native-app
           path: dist/native/*
